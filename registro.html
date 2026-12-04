@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro escolar — Autoservicios BUAP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="topbar"></div>
+
+<header class="banner-interno">
+  <div class="marca">Autoservicios <b>BUAP</b></div>
+</header>
+
+<nav class="pestanas" aria-label="Secciones">
+  <span class="pestana">Información Personal</span>
+  <span class="pestana activa">Servicios al Alumno</span>
+  <div class="pestanas-der">
+    <a href="menu.html">REGRESAR A MENÚ</a>
+    <a href="#" class="demo-link">Mapa del sitio</a>
+    <a href="#" class="demo-link">Ayuda</a>
+    <a href="index.html">Salir</a>
+  </div>
+</nav>
+
+<main class="contenido">
+  <h1>Registro escolar</h1>
+  <div class="regla"></div>
+
+  <ul class="lista-enlaces">
+    <li><a href="#" class="abrir-modal">Boleta de Calificaciones Parciales (Nivel Medio Superior)</a></li>
+    <li><a href="calificaciones.html">Calificaciones finales</a></li>
+    <li><a href="#" class="demo-link">Detalle de Calificaciones</a></li>
+    <li>
+      <a href="#" class="demo-link">Historia académica</a>
+      <span class="sub">(... Visualización de la historia académica + Impresión del Kardex Simple)</span>
+    </li>
+    <li>
+      <a href="#" class="demo-link">Evaluación de grado</a>
+      <span class="sub">Avance académico de acuerdo a su Plan de Estudios...</span>
+    </li>
+    <li><a href="#" class="demo-link">Autoridades de Unidad Académica</a></li>
+    <li><a href="#" class="demo-link">Servicio Social y Práctica Profesional</a></li>
+  </ul>
+</main>
+
+<!-- Modal de error: Nivel o estatus no válido -->
+<div class="modal-fondo" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+  <div class="modal">
+    <div class="icono-x">×</div>
+    <h2 id="modal-titulo">Nivel o estatus no válido</h2>
+    <p>¡El acceso no está permitido para el nivel y/o estatus académico!</p>
+    <button class="btn-aceptar" type="button">Aceptar</button>
+  </div>
+</div>
+
+<footer class="pie-interno">VERSIÓN: 8.9<br/>© 2021 Benemérita Universidad Autónoma de Puebla</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

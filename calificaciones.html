@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calificaciones finales — Autoservicios BUAP</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="topbar"></div>
+
+<header class="banner-interno">
+  <div class="marca">Autoservicios <b>BUAP</b></div>
+</header>
+
+<nav class="pestanas" aria-label="Secciones">
+  <span class="pestana">Información Personal</span>
+  <span class="pestana activa">Servicios al Alumno</span>
+  <div class="pestanas-der">
+    <a href="menu.html">REGRESAR A MENÚ</a>
+    <a href="#" class="demo-link">Mapa del sitio</a>
+    <a href="#" class="demo-link">Ayuda</a>
+    <a href="index.html">Salir</a>
+  </div>
+</nav>
+
+<main class="contenido">
+  <div class="encabezado-alumno">
+    <span><span id="matricula-header">202543284</span> SAID REYES BAUTISTA</span>
+    <span id="fecha-consulta"></span>
+  </div>
+
+  <h1>Calificaciones finales</h1>
+  <div class="regla"></div>
+
+  <!-- Selector de periodo -->
+  <div class="selector-periodo">
+    <label for="periodo-btn">Seleccionar un Periodo:</label>
+    <div class="dropdown">
+      <button class="dropdown-btn" id="periodo-btn" type="button">Otoño 2026</button>
+      <div class="dropdown-menu" role="listbox">
+        <div class="dropdown-opcion sel" data-periodo="Otoño 2026"><span class="radio"></span>Otoño 2026</div>
+        <div class="dropdown-opcion" data-periodo="Primavera 2026"><span class="radio"></span>Primavera 2026</div>
+        <div class="dropdown-opcion" data-periodo="Otoño 2025"><span class="radio"></span>Otoño 2025</div>
+      </div>
+    </div>
+    <button class="btn-enviar" type="button">Enviar</button>
+  </div>
+
+  <!-- Sin datos para el periodo -->
+  <div class="sin-datos" style="display:none;">
+    <p>No se encontraron calificaciones registradas para el periodo <strong class="periodo-nombre"></strong>.</p>
+    <p><a class="otro-periodo" href="#">Selecciona otro periodo</a></p>
+  </div>
+
+  <!-- Resultados: Otoño 2026 -->
+  <div class="resultados" data-periodo="Otoño 2026" style="display:none;">
+    <table class="tabla-info">
+      <tr><td>Información de Alumno</td><td></td></tr>
+      <tr><td>Nivel:</td><td>Licenciatura</td></tr>
+      <tr><td>Programa:</td><td>Ing. en Sistemas y TI Industria</td></tr>
+      <tr><td>Periodo de Admisión:</td><td>Otoño 2025</td></tr>
+      <tr><td>Periodo de Catálogo:</td><td>Otoño 2025</td></tr>
+      <tr><td>Escuela:</td><td>Complejo Regional Centro</td></tr>
+      <tr><td>Campus:</td><td>Regional San José Chiapa</td></tr>
+      <tr><td>Carrera:</td><td>Ing en Sistemas y TI Industria</td></tr>
+      <tr><td>Estado Académico:</td><td></td></tr>
+    </table>
+
+    <table class="tabla-calif">
+      <thead>
+        <tr><th colspan="12" class="grupo">Licenciatura Trabajo de curso</th></tr>
+        <tr>
+          <th>NRC</th><th>Materia</th><th>Curso</th><th>Sección</th><th>Título de Curso</th>
+          <th>Campus</th><th>Calificación Final</th><th>Intentadas</th><th>Ganadas</th>
+          <th>PGA</th><th>Horas</th><th>Puntos de Calidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>71204</td><td>ACCC</td><td>003</td><td>000</td><td>Cálculo Integral</td><td>Regional San José Chiapa</td><td>08</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>48.00</td></tr>
+        <tr><td>71412</td><td>ACCC</td><td>004</td><td>1S1</td><td>Electricidad y Magnetismo</td><td>Regional San José Chiapa</td><td>09</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>45.00</td></tr>
+        <tr><td>72108</td><td>ISTA</td><td>007</td><td>000</td><td>Programación Orientada a Objetos</td><td>Regional San José Chiapa</td><td>10</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>54.00</td></tr>
+        <tr><td>70891</td><td>FGMA</td><td>006</td><td>901</td><td>Inglés III</td><td>Regional San José Chiapa</td><td>10</td><td>4.000</td><td>4.000</td><td>4.000</td><td>4.00</td><td>34.00</td></tr>
+        <tr><td>72315</td><td>ISTA</td><td>008</td><td>000</td><td>Ingeniería de Software III</td><td>Regional San José Chiapa</td><td>10</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>54.00</td></tr>
+        <tr><td>72490</td><td>ISTA</td><td>009</td><td>1S1</td><td>Redes de Computadoras I</td><td>Regional San José Chiapa</td><td>08</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>48.00</td></tr>
+        <tr><td>72604</td><td>ISTA</td><td>010</td><td>000</td><td>Ingeniería y Tecnologías Web II</td><td>Regional San José Chiapa</td><td>08</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>57.00</td></tr>
+        <tr><td>71988</td><td>ACCC</td><td>005</td><td>000</td><td>Probabilidad y Estadística</td><td>Regional San José Chiapa</td><td>08</td><td>6.000</td><td>6.000</td><td>6.000</td><td>6.00</td><td>42.00</td></tr>
+      </tbody>
+    </table>
+
+    <table class="tabla-calif tabla-resumen">
+      <thead>
+        <tr><th colspan="6" class="grupo">Resumen Licenciatura</th></tr>
+        <tr>
+          <th></th><th class="num">Intentadas</th><th class="num">Ganadas</th>
+          <th class="num">PGA</th><th class="num">Horas</th><th class="num">Puntos de Calidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Periodo Actual:</td><td class="num">46.000</td><td class="num">46.000</td><td class="num">46.000</td><td class="num">72.00</td><td class="num">382.00</td></tr>
+        <tr><td>Transferir:</td><td class="num">102.000</td><td class="num">30.000</td><td class="num">30.000</td><td class="num">238.00</td><td class="num">0.00</td></tr>
+        <tr><td>Global:</td><td class="num">148.000</td><td class="num">76.000</td><td class="num">76.000</td><td class="num">310.00</td><td class="num">8.30</td></tr>
+      </tbody>
+    </table>
+
+    <p><a class="otro-periodo" href="#">Selecciona otro periodo</a></p>
+  </div>
+
+  <!-- Resultados: Primavera 2026 -->
+  <div class="resultados" data-periodo="Primavera 2026" style="display:none;">
+    <table class="tabla-info">
+      <tr><td>Información de Alumno</td><td></td></tr>
+      <tr><td>Nivel:</td><td>Licenciatura</td></tr>
+      <tr><td>Programa:</td><td>Ing. en Sistemas y TI Industria</td></tr>
+      <tr><td>Periodo de Admisión:</td><td>Otoño 2025</td></tr>
+      <tr><td>Periodo de Catálogo:</td><td>Otoño 2025</td></tr>
+      <tr><td>Escuela:</td><td>Complejo Regional Centro</td></tr>
+      <tr><td>Campus:</td><td>Regional San José Chiapa</td></tr>
+      <tr><td>Carrera:</td><td>Ing en Sistemas y TI Industria</td></tr>
+      <tr><td>Estado Académico:</td><td></td></tr>
+    </table>
+
+    <table class="tabla-calif">
+      <thead>
+        <tr><th colspan="12" class="grupo">Licenciatura Trabajo de curso</th></tr>
+        <tr>
+          <th>NRC</th><th>Materia</th><th>Curso</th><th>Sección</th><th>Título de Curso</th>
+          <th>Campus</th><th>Calificación Final</th><th>Intentadas</th><th>Ganadas</th>
+          <th>PGA</th><th>Horas</th><th>Puntos de Calidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>67103</td><td>ACCC</td><td>002</td><td>000</td><td>Matemáticas</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>45099</td><td>ACCC</td><td>002</td><td>1S1</td><td>Metrología</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>40946</td><td>ISTA</td><td>004</td><td>000</td><td>Metrología</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>67594</td><td>FGMA</td><td>005</td><td>901</td><td>Inglés II</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>66339</td><td>ISTA</td><td>006</td><td>000</td><td>Ingeniería de Software II</td><td>Regional San José Chiapa</td><td>6.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>41886</td><td>ISTA</td><td>004</td><td>000</td><td>Ingeniería de Software II</td><td>Regional San José Chiapa</td><td>6.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>41959</td><td>ISTA</td><td>005</td><td>1S1</td><td>Base de Datos II</td><td>Regional San José Chiapa</td><td>6.363</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td>36.00</td></tr>
+        <tr><td>66382</td><td>ISTA</td><td>006</td><td>000</td><td>Ingeniería y Tecnologías Web I</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+        <tr><td>42000</td><td>ISTA</td><td>006</td><td>000</td><td>Ingeniería y Tecnologías Web I</td><td>Regional San José Chiapa</td><td>4.000</td><td>0.000</td><td>0.000</td><td>0.000</td><td>0.00</td><td></td></tr>
+      </tbody>
+    </table>
+
+    <table class="tabla-calif tabla-resumen">
+      <thead>
+        <tr><th colspan="6" class="grupo">Resumen Licenciatura</th></tr>
+        <tr>
+          <th></th><th class="num">Intentadas</th><th class="num">Ganadas</th>
+          <th class="num">PGA</th><th class="num">Horas</th><th class="num">Puntos de Calidad</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Periodo Actual:</td><td class="num">48.000</td><td class="num">8.000</td><td class="num">8.000</td><td class="num">72.00</td><td class="num">0.00</td></tr>
+        <tr><td>Transferir:</td><td class="num">102.000</td><td class="num">30.000</td><td class="num">30.000</td><td class="num">238.00</td><td class="num">0.00</td></tr>
+        <tr><td>Global:</td><td class="num">102.000</td><td class="num">30.000</td><td class="num">30.000</td><td class="num">238.00</td><td class="num">7.93</td></tr>
+      </tbody>
+    </table>
+
+    <p><a class="otro-periodo" href="#">Selecciona otro periodo</a></p>
+  </div>
+</main>
+
+<footer class="pie-interno">VERSIÓN: 8.7.1<br/>© 2021 Benemérita Universidad Autónoma de Puebla</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
